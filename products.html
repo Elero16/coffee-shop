@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог | Belem & Bo</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Belem & Bo</a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="products.html" class="nav-link">Каталог</a>
+                <a href="#" class="nav-link">О нас</a>
+                <a href="#" class="nav-link">Контакты</a>
+            </nav>
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Каталог кофе</h2>
+            
+            <div class="filters">
+                <div class="filter-group">
+                    <h3>Тип кофе</h3>
+                    <div class="filter-options">
+                        <button class="filter-btn active" data-filter="all">Все</button>
+                        <button class="filter-btn" data-filter="espresso">Эспрессо</button>
+                        <button class="filter-btn" data-filter="milk">С молоком</button>
+                        <button class="filter-btn" data-filter="cold">Холодный</button>
+                    </div>
+                </div>
+                
+                <div class="filter-group">
+                    <h3>Цена</h3>
+                    <div class="filter-options">
+                        <button class="filter-btn" data-price="0-150">До 150 ₽</button>
+                        <button class="filter-btn" data-price="150-200">150 - 200 ₽</button>
+                        <button class="filter-btn" data-price="200+">От 200 ₽</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+               
+                <div class="product-card" data-category="espresso" data-price="150">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/d2691e/ffffff?text=Эспрессо" alt="Эспрессо">
+                        <button class="add-to-cart-btn" onclick="addToCart(1)">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Эспрессо</h3>
+                        <p class="product-description">Крепкий и насыщенный кофе</p>
+                        <div class="product-price">150 ₽</div>
+                    </div>
+                </div>
+                
+              
+                <div class="product-card" data-category="milk" data-price="180">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/8b4513/ffffff?text=Капучино" alt="Капучино">
+                        <button class="add-to-cart-btn" onclick="addToCart(2)">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Капучино</h3>
+                        <p class="product-description">Кофе с молочной пеной</p>
+                        <div class="product-price">180 ₽</div>
+                    </div>
+                </div>
+                
+               
+                <div class="product-card" data-category="milk" data-price="200">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/a0522d/ffffff?text=Латте" alt="Латте">
+                        <button class="add-to-cart-btn" onclick="addToCart(3)">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Латте</h3>
+                        <p class="product-description">Мягкий кофе с молоком</p>
+                        <div class="product-price">200 ₽</div>
+                    </div>
+                </div>
+                
+               
+                <div class="product-card" data-category="espresso" data-price="160">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/cd853f/ffffff?text=Американо" alt="Американо">
+                        <button class="add-to-cart-btn" onclick="addToCart(4)">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Американо</h3>
+                        <p class="product-description">Разбавленный эспрессо</p>
+                        <div class="product-price">160 ₽</div>
+                    </div>
+                </div>
+                
+             
+                <div class="product-card" data-category="cold" data-price="220">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/deb887/ffffff?text=Айс+Латте" alt="Айс Латте">
+                        <button class="add-to-cart-btn" onclick="addToCart(5)">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Айс Латте</h3>
+                        <p class="product-description">Латте со льдом</p>
+                        <div class="product-price">220 ₽</div>
+                    </div>
+                </div>
+                
+               
+                <div class="product-card" data-category="cold" data-price="190">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/d2b48c/ffffff?text=Фраппе" alt="Фраппе">
+                        <button class="add-to-cart-btn" onclick="addToCart(6)">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Фраппе</h3>
+                        <p class="product-description">Холодный кофе со льдом</p>
+                        <div class="product-price">190 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Brew & Bean</h3>
+                    <p>Лучший кофе в вашем городе. Свежая обжарка каждый день.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Санкт-Петербург, наб. Реки Карповки</p>
+                    <p><i class="fas fa-phone"></i> +7 (812) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> rozhik.lr36@gmail,com</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Режим работы</h3>
+                    <p>Пн-Пт: 8:00 - 22:00</p>
+                    <p>Сб-Вс: 9:00 - 23:00</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Belem & Bo. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Фильтрация продуктов
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const productCards = document.querySelectorAll('.product-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Удалить активный класс у всех кнопок
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Добавить активный класс к нажатой кнопке
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    const priceFilter = this.getAttribute('data-price');
+                    
+                    productCards.forEach(card => {
+                        let show = true;
+                        
+                        // Фильтрация по категории
+                        if (filter && filter !== 'all') {
+                            const category = card.getAttribute('data-category');
+                            if (category !== filter) {
+                                show = false;
+                            }
+                        }
+                        
+                        // Фильтрация по цене
+                        if (priceFilter) {
+                            const price = parseInt(card.getAttribute('data-price'));
+                            if (priceFilter === '0-150' && price > 150) {
+                                show = false;
+                            } else if (priceFilter === '150-200' && (price < 150 || price > 200)) {
+                                show = false;
+                            } else if (priceFilter === '200+' && price < 200) {
+                                show = false;
+                            }
+                        }
+                        
+                        card.style.display = show ? 'block' : 'none';
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
